@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.nobletlhaole.twa",
+    "sha256_cert_fingerprints": ["21:75:CD:DB:20:77:EC:A9:42:62:51:A4:B9:DF:A2:6D:B4:0F:DF:92:E7:E9:6A:00:A3:8B:05:5F:6E:CA:62:F2"]
+  }
+}]
