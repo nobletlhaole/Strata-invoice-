@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "com.stratainvoice.app", "sha256_cert_fingerprints": ["FA:C6:71:27:D9:0C:9D:8C:27:96:BF:9E:62:5D:5A:2A:3D:06:5E:3B:6B:5E:7B:7A:4D:A3:1C:0B:1A:0F:3D"]}}]
